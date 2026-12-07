@@ -22,25 +22,25 @@ Pehli baar aaye ho? Apne goal ke hisaab se yahan se shuru karo:
   → Dekho [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) — Instagram, LinkedIn, Facebook, YouTube aur X ke playbooks + workflows.
 
 - **⚙️ Poora automation setup chahiye — ads, dashboards, AI agents, voice agents?**
-  → Jao [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) — ad publishing, ads account setup, central dashboards, AI agents, voice agents, n8n / Make / Zapier.
+  → Jao [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) — 4 skills, 5 n8n workflows, 6 automation-types docs, TOOLS.md aur research doc.
 
 - **🤖 AI ko marketing me sahi tarike se use karna hai?**
-  → Dekho [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) — AI in marketing: AI tools, agents and AI-first workflows for marketers.
+  → Dekho [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) — 5 docs, 5 prompt files (27 prompts), 4 skills aur 4 n8n workflows — poora content LIVE hai.
 
 - **🗺️ Pehle poora map samajhna hai?**
   → Isi repo me [ECOSYSTEM.md](./ECOSYSTEM.md) padho — har repo ke andar kya-kya hai, file-level detail ke saath.
 
 ---
 
-## 📚 Chaaron Repos — Ek Nazar Me
+## 📚 Paanchon Repos — Ek Nazar Me
 
 | Repo | Kya hai | Kiske liye | Highlights |
 |---|---|---|---|
 | [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) | 81 original marketing skills for AI agents | Marketers, AI agent builders, teams jo AI ko marketing ka kaam karwana chahte hain | `skills/<name>/SKILL.md` + `skill.yaml` format, `INDEX.md`, `TOOLS.md` — 31-tool guide |
 | [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) | Complete real estate automation for India | Real estate marketers, developers, channel partners, sales teams | `flows/` (WhatsApp, call, listing verification, image standards), `workflows/` (4 n8n JSONs), `skills/` (3), `tools/TOOLS.md` (16 tools), `docs/research.md` |
 | [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) | Social media automation system | Social media managers, creators, brands, agencies | `docs/playbooks/` (Instagram, LinkedIn, Facebook, YouTube, X), `workflows/` (5 n8n JSONs), `skills/` (3), `tools/TOOLS.md`, `docs/research.md` |
-| [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) | Complete automation knowledge hub | Marketers, growth teams, founders jo manual kaam khatm karna chahte hain | Ad publishing, ads account setup, central dashboards, AI agents, voice agents, n8n / Make / Zapier |
-| [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) | AI in marketing — AI tools, agents and AI-first workflows for marketers | Marketers, creators, teams jo AI ko apne marketing me laana chahte hain | AI tools, AI agents, AI-first workflows (repo abhi building hai) |
+| [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) | Complete automation knowledge hub | Marketers, growth teams, founders jo manual kaam khatm karna chahte hain | `skills/` (4 skills), `workflows/` (5 n8n workflows), `docs/automation-types/` (6 docs), `tools/TOOLS.md`, `docs/research.md` |
+| [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) | AI in marketing — models, costing, APIs, local AI, prompts aur skills | Marketers, creators, teams jo AI ko apne marketing me laana chahte hain | `docs/` (5 docs), `prompts/` (5 prompt files, 27 prompts), `skills/` (4 skills), `workflows/` (4 n8n workflows) — poora content LIVE hai |
 
 ---
 
@@ -87,6 +87,13 @@ Pehle platform-wise playbooks se social media system banao, phir bade automation
         │                 │                   │                  │
         └────────────► Skills har repo me kaam aati hain ◄───────┘
                       Automation har system ko jodti hai
+
+                    ┌──────────────────┐
+                    │  ai-in-marketing │
+                    │  5 Docs • 5 Prompt files (27 prompts) │
+                    │  4 Skills • 4 n8n workflows │
+                    └──────────────────┘
+                      AI har repo ko intelligence deti hai
 ```
 
 **Simple shabdon me:**
@@ -95,6 +102,7 @@ Pehle platform-wise playbooks se social media system banao, phir bade automation
 - **Real Estate Automation** = ek industry ka complete system — leads se site visit tak (`real-estate-automation`)
 - **Social Media Automation** = content aur community ka system — har platform ke liye (`social-media-automation`)
 - **Automations for Marketers** = engine — ads, dashboards, AI agents aur tools ko jodne wala layer (`automations-for-marketers`)
+- **AI in Marketing** = AI ka layer — models, costing, prompts aur local AI (`ai-in-marketing`)
 - **Marketing Ecosystem (ye repo)** = map — taaki tum kho na jao, aur sahi repo sahi time par kholo
 
 ---
@@ -104,8 +112,8 @@ Pehle platform-wise playbooks se social media system banao, phir bade automation
 - **🧠 [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers)** — 81 original marketing skills for AI agents, INDEX aur 31-tool guide ke saath.
 - **🏠 [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation)** — India ke liye complete real estate automation: WhatsApp, call, listing verification, image standards, 4 n8n workflows aur 3 skills.
 - **📱 [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation)** — Instagram, LinkedIn, Facebook, YouTube aur X ke playbooks, 5 n8n workflows aur 3 skills ke saath social media automation.
-- **⚙️ [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers)** — Complete automation knowledge hub: ad publishing, ads account setup, central dashboards, AI agents, voice agents, n8n / Make / Zapier.
-- **🤖 [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing)** — AI in marketing — AI tools, agents and AI-first workflows for marketers.
+- **⚙️ [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers)** — Complete automation knowledge hub: 4 skills, 5 n8n workflows, 6 automation-types docs, TOOLS.md aur research doc.
+- **🤖 [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing)** — AI in marketing: 5 docs, 5 prompt files (27 prompts), 4 skills aur 4 n8n workflows — poora content LIVE hai.
 
 Detailed file-level overview ke liye → [ECOSYSTEM.md](./ECOSYSTEM.md)
 
@@ -123,12 +131,12 @@ Detailed file-level overview ke liye → [ECOSYSTEM.md](./ECOSYSTEM.md)
 - 🏠 [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation)
 - 📱 [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation)
 - ⚙️ [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers)
-- 🤖 [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) — AI in marketing — AI tools, agents and AI-first workflows for marketers.
+- 🤖 [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) — 5 docs, 5 prompt files (27 prompts), 4 skills aur 4 n8n workflows — poora content LIVE hai
 
 ---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/giphy.gif" width="220" alt="Celebration — huge shoutout to my brothers"/>
+  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/200w.gif" width="220" alt="Celebration — huge shoutout to my brothers"/>
 </p>
 
 > 🙌 Huge Shoutout to My Brothers — [Bharat Singh](https://github.com/imbharat420) & [Techh Jork](https://github.com/techhjork) — the tech brains behind the scenes who patiently explain every tech bit to me and helped make all of this happen. Go follow them! ⭐
