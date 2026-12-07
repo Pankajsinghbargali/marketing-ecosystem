@@ -1,0 +1,5 @@
+name: "marketing_ecosystem"
+title: "Marketing Ecosystem Router"
+description: "Route any marketing task to the right repo, skill and tools, in the right order, across Pankaj Singh's five-repo marketing ecosystem."
+category: "Work and knowledge"
+include_in_prompt: true

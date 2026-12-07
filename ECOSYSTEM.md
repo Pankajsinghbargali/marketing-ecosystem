@@ -1,6 +1,6 @@
 # 🗺️ Marketing Ecosystem — Detailed Overview
 
-Ye document **Pankaj Singh** ke chaar-repo marketing ecosystem ka detailed map hai. Har repo ke andar kya-kya hai, kaun si repo kab use karni hai, aur repos aapas me kaise cross-link hoti hain — sab yahan hai.
+Ye document **Pankaj Singh** ke paanch-repo marketing ecosystem ka detailed map hai. Har repo ke andar kya-kya hai, kaun si repo kab use karni hai, aur repos aapas me kaise cross-link hoti hain — sab yahan hai.
 
 **Hub repo:** marketing-ecosystem (ye wali repo) — overview, learning paths aur map ke liye.
 
@@ -103,6 +103,19 @@ Ye document **Pankaj Singh** ke chaar-repo marketing ecosystem ka detailed map h
 
 ---
 
+## 5. 🤖 ai-in-marketing
+
+**Link:** https://github.com/Pankajsinghbargali/ai-in-marketing
+
+**Kya hai:** AI in marketing — AI tools, agents and AI-first workflows for marketers. Ye repo abhi building hai, isliye yahan sirf ye generic overview diya gaya hai, specifics repo ready hone par wahi se milenge.
+
+**Kab use karo:**
+
+- Jab tumhe AI tools aur AI agents ko apne marketing workflow me laana ho
+- Jab tum AI-first tarike se marketing ka kaam karna seekhna chahte ho
+
+---
+
 ## 🤔 Kaun Si Repo Kab Use Kare? — Quick Guide
 
 | Tumhara kaam | Pehle ye repo | Phir ye repo |
@@ -112,6 +125,7 @@ Ye document **Pankaj Singh** ke chaar-repo marketing ecosystem ka detailed map h
 | Social media system banana hai | social-media-automation | automations-for-marketers |
 | Ads, dashboards, AI / voice agents setup karne hain | automations-for-marketers | marketing-skills-for-marketers |
 | Poora ecosystem samajhna hai | marketing-ecosystem (ye repo) | Apne goal wali repo |
+| AI ko marketing me use karna hai | ai-in-marketing | automations-for-marketers |
 
 ---
 
@@ -122,7 +136,8 @@ marketing-ecosystem (hub)
   ├── → marketing-skills-for-marketers   (skills ki foundation)
   ├── → real-estate-automation           (industry system: real estate)
   ├── → social-media-automation          (platform system: social media)
-  └── → automations-for-marketers       (automation engine)
+  ├── → automations-for-marketers       (automation engine)
+  └── → ai-in-marketing                  (AI tools, agents, AI-first workflows)
 
 marketing-skills-for-marketers
   ├── → real-estate-automation     (skills wahan ke flows me apply hoti hain)

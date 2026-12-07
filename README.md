@@ -1,10 +1,10 @@
 # 🌐 Marketing Ecosystem — by Pankaj Singh
 
-### 🚀 Ek Ecosystem, Chaar Repos — Skills, Real Estate, Social Media, Automation. Sab kuch ek jagah se.
+### 🚀 Ek Ecosystem, Paanch Repos — Skills, Real Estate, Social Media, Automation aur AI in Marketing. Sab kuch ek jagah se.
 
 > Main hoon **Pankaj Singh** — Performance & Growth Marketer since 2018, Meta & Google Ads specialist, luxury real estate / travel / B2B brands ke liye kaam kiya hai, aur **Founder, Bargali AI**.
 >
-> Ye repo koi code library nahi hai — ye hai **overview hub** mere poore chaar-repo marketing ecosystem ka. Yahan se tumhe samajh aayega ki kaun si repo kya karti hai, kahan se shuru karna hai, aur saari repos aapas me kaise judti hain.
+> Ye repo koi code library nahi hai — ye hai **overview hub** mere poore paanch-repo marketing ecosystem ka. Yahan se tumhe samajh aayega ki kaun si repo kya karti hai, kahan se shuru karna hai, aur saari repos aapas me kaise judti hain.
 
 ---
 
@@ -24,6 +24,9 @@ Pehli baar aaye ho? Apne goal ke hisaab se yahan se shuru karo:
 - **⚙️ Poora automation setup chahiye — ads, dashboards, AI agents, voice agents?**
   → Jao [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) — ad publishing, ads account setup, central dashboards, AI agents, voice agents, n8n / Make / Zapier.
 
+- **🤖 AI ko marketing me sahi tarike se use karna hai?**
+  → Dekho [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) — AI in marketing: AI tools, agents and AI-first workflows for marketers.
+
 - **🗺️ Pehle poora map samajhna hai?**
   → Isi repo me [ECOSYSTEM.md](./ECOSYSTEM.md) padho — har repo ke andar kya-kya hai, file-level detail ke saath.
 
@@ -37,6 +40,7 @@ Pehli baar aaye ho? Apne goal ke hisaab se yahan se shuru karo:
 | [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) | Complete real estate automation for India | Real estate marketers, developers, channel partners, sales teams | `flows/` (WhatsApp, call, listing verification, image standards), `workflows/` (4 n8n JSONs), `skills/` (3), `tools/TOOLS.md` (16 tools), `docs/research.md` |
 | [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) | Social media automation system | Social media managers, creators, brands, agencies | `docs/playbooks/` (Instagram, LinkedIn, Facebook, YouTube, X), `workflows/` (5 n8n JSONs), `skills/` (3), `tools/TOOLS.md`, `docs/research.md` |
 | [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) | Complete automation knowledge hub | Marketers, growth teams, founders jo manual kaam khatm karna chahte hain | Ad publishing, ads account setup, central dashboards, AI agents, voice agents, n8n / Make / Zapier |
+| [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) | AI in marketing — AI tools, agents and AI-first workflows for marketers | Marketers, creators, teams jo AI ko apne marketing me laana chahte hain | AI tools, AI agents, AI-first workflows (repo abhi building hai) |
 
 ---
 
@@ -101,14 +105,31 @@ Pehle platform-wise playbooks se social media system banao, phir bade automation
 - **🏠 [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation)** — India ke liye complete real estate automation: WhatsApp, call, listing verification, image standards, 4 n8n workflows aur 3 skills.
 - **📱 [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation)** — Instagram, LinkedIn, Facebook, YouTube aur X ke playbooks, 5 n8n workflows aur 3 skills ke saath social media automation.
 - **⚙️ [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers)** — Complete automation knowledge hub: ad publishing, ads account setup, central dashboards, AI agents, voice agents, n8n / Make / Zapier.
+- **🤖 [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing)** — AI in marketing — AI tools, agents and AI-first workflows for marketers.
 
 Detailed file-level overview ke liye → [ECOSYSTEM.md](./ECOSYSTEM.md)
 
 ---
 
+## 🧭 Is Hub Ki Apni Skill
+
+- **🧭 Router Skill:** Is hub me ek master router skill bhi hai — [`skills/marketing-ecosystem/`](https://github.com/Pankajsinghbargali/marketing-ecosystem/tree/main/skills/marketing-ecosystem) — jo tumhare kaam ko dekh kar sahi repo, sahi skill aur sahi tools tak le jaati hai, sahi order me.
+
+---
+
+## 🔗 Related Repositories
+
+- 🧠 [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers)
+- 🏠 [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation)
+- 📱 [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation)
+- ⚙️ [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers)
+- 🤖 [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) — AI in marketing — AI tools, agents and AI-first workflows for marketers.
+
+---
+
 ## ⭐ Pasand Aaya? Support Karo
 
-- ⭐ **Star all four repos** — taaki ye kaam aur marketers tak pahunche
+- ⭐ **Star all five repos** — taaki ye kaam aur marketers tak pahunche
 - 👤 **Follow karo:** [@Pankajsinghbargali](https://github.com/Pankajsinghbargali) on GitHub
 - 🌐 **Bargali AI:** [https://bargali.ai.studio](https://bargali.ai.studio)
 - 📸 **Instagram:** [@pankajsinghbargali](https://www.instagram.com/pankajsinghbargali)
