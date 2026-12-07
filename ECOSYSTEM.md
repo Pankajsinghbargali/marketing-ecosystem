@@ -86,14 +86,13 @@ Ye document **Pankaj Singh** ke paanch-repo marketing ecosystem ka detailed map 
 
 **Kya hai:** Complete automation knowledge hub — marketers ke liye automation ka sabse bada layer: ads se dashboards tak, AI agents se voice agents tak, aur n8n / Make / Zapier jaise tools tak.
 
-**Andar kya-kya hai (topics):**
+**Andar kya-kya hai:**
 
-- Ad publishing — ads ko systematically publish aur manage karna
-- Ads account setup — sahi structure ke saath account setup
-- Central dashboards — saara data ek jagah dekhne ka system
-- AI agents — marketing kaamo ke liye AI agents ka use
-- Voice agents — voice-based automation ka use
-- n8n / Make / Zapier — teen major automation platforms ka practical use
+- `skills/` — 4 skills
+- `workflows/` — 5 n8n workflows
+- `docs/automation-types/` — 6 automation-types docs
+- `tools/TOOLS.md` — tools guide
+- `docs/research.md` — research doc
 
 **Kab use karo:**
 
@@ -107,7 +106,14 @@ Ye document **Pankaj Singh** ke paanch-repo marketing ecosystem ka detailed map 
 
 **Link:** https://github.com/Pankajsinghbargali/ai-in-marketing
 
-**Kya hai:** AI in marketing — AI tools, agents and AI-first workflows for marketers. Ye repo abhi building hai, isliye yahan sirf ye generic overview diya gaya hai, specifics repo ready hone par wahi se milenge.
+**Kya hai:** AI in marketing — models, costing, APIs, local AI, prompts aur skills. Poora content LIVE hai.
+
+**Andar kya-kya hai:**
+
+- `docs/` — 5 docs
+- `prompts/` — 5 prompt files (27 prompts)
+- `skills/` — 4 skills
+- `workflows/` — 4 n8n workflows
 
 **Kab use karo:**
 
@@ -137,7 +143,7 @@ marketing-ecosystem (hub)
   ├── → real-estate-automation           (industry system: real estate)
   ├── → social-media-automation          (platform system: social media)
   ├── → automations-for-marketers       (automation engine)
-  └── → ai-in-marketing                  (AI tools, agents, AI-first workflows)
+  └── → ai-in-marketing                  (5 docs, 5 prompt files — 27 prompts, 4 skills, 4 n8n workflows)
 
 marketing-skills-for-marketers
   ├── → real-estate-automation     (skills wahan ke flows me apply hoti hain)
@@ -155,7 +161,13 @@ social-media-automation
 automations-for-marketers
   ├── → marketing-skills-for-marketers  (automation ke peeche ki marketing soch)
   ├── → real-estate-automation          (real-estate specific implementation)
-  └── → social-media-automation         (social-media specific implementation)
+  ├── → social-media-automation         (social-media specific implementation)
+  └── → ai-in-marketing                 (AI models, prompts aur skills ke liye)
+
+ai-in-marketing
+  ├── → marketing-skills-for-marketers  (general marketing skills ke liye)
+  ├── → automations-for-marketers       (AI workflows ko automate karne ke liye)
+  └── → marketing-ecosystem             (poora ecosystem map ke liye)
 ```
 
 **Ek line me samjho:**
@@ -163,6 +175,7 @@ automations-for-marketers
 - **Skills** sikhati hain *kya aur kaise* karna hai.
 - **Real Estate** aur **Social Media** repos dikhati hain wohi kaam *ek specific field me asal me kaise* hota hai.
 - **Automations** jodti hai sab ko — taaki kaam baar-baar haath se na karna pade.
+- **AI in Marketing** har system ko intelligence deti hai — models, prompts aur costing ke saath.
 - **Ye hub** tumhe batata hai *kahan se shuru* karna hai.
 
 ---
