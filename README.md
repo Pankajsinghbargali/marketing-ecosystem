@@ -127,6 +127,10 @@ Detailed file-level overview ke liye → [ECOSYSTEM.md](./ECOSYSTEM.md)
 
 ---
 
+> 🙌 Huge Shoutout to My Brothers — [Bharat Singh](https://github.com/imbharat420) & [Techh Jork](https://github.com/techhjork) — the tech brains behind the scenes who patiently explain every tech bit to me and helped make all of this happen. Go follow them! ⭐
+
+---
+
 ## ⭐ Pasand Aaya? Support Karo
 
 - ⭐ **Star all five repos** — taaki ye kaam aur marketers tak pahunche
