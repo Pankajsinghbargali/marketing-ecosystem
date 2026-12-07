@@ -1,5 +1,7 @@
 # 🌐 Marketing Ecosystem — by Pankaj Singh
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Repos](https://img.shields.io/badge/Repos-6-blue)
+
 ### 🚀 Ek Ecosystem, Paanch Repos — Skills, Real Estate, Social Media, Automation aur AI in Marketing. Sab kuch ek jagah se.
 
 > Main hoon **Pankaj Singh** — Performance & Growth Marketer since 2018, Meta & Google Ads specialist, luxury real estate / travel / B2B brands ke liye kaam kiya hai, aur **Founder, Bargali AI**.
